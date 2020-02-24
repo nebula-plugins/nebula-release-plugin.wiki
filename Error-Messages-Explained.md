@@ -1,4 +1,4 @@
-### I am getting an error involving `org.gradle.api.GradleException: Inferred version cannot be lower than nearest. Required by selected strategy.`
+### `org.gradle.api.GradleException: Inferred version cannot be lower than nearest. Required by selected strategy.`
 
 Example error:
 
